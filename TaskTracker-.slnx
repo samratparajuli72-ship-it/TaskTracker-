@@ -1,3 +1,11 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="BugTask.cs" />
+    <File Path="ITaskRepository.cs" />
+    <File Path="ReportService.cs" />
+    <File Path="StorageService.cs" />
+    <File Path="TaskItem.cs" />
+  </Folder>
+  <Project Path="../TaskTracker.Tests/TaskTracker.Tests.csproj" Id="2fa3a9b6-586a-4eb2-ac8a-5b3290eeb664" />
   <Project Path="TaskTracker-.csproj" />
 </Solution>
